@@ -1,0 +1,20 @@
+<!doctype html><html lang="en">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f5f4fa"><title>Recall Studio — Study smarter</title><meta name="description" content="An offline active recall studio for notes, flashcards, quizzes and spaced repetition."><link rel="stylesheet" href="style.css"></head>
+<body>
+<div class="shell">
+<aside class="sidebar" id="sidebar">
+<a href="#" class="logo" id="logo"><span class="logo-mark"><i></i><i></i><i></i></span><span>recall<span>studio.</span><small>ACTIVE RECALL WORKSPACE</small></span></a>
+<div class="workspace"><div class="avatar" id="avatar">S</div><div><strong id="workspace-name">Student's studio</strong><span>Personal study space</span></div></div>
+<nav id="nav" aria-label="Navigation"></nav>
+<div class="sidebar-bottom"><div class="local"><i></i><span>Saved on this device</span></div><button class="nav-btn" data-view="settings"><b>⚙</b> Settings & backup</button></div>
+</aside>
+<main class="main">
+<header class="topbar"><div class="top-left"><button class="icon-btn mobile-menu" id="menu" aria-label="Open navigation">☰</button><span id="crumb">Studio / Overview</span></div><div class="top-actions"><button class="btn secondary" id="quick-review">◉ Study now</button><button class="btn primary" id="quick-add">＋ New collection</button></div></header>
+<div class="main-inner"><div class="demo-banner" id="demo" hidden><span><strong>Sample workspace.</strong> Explore the example CS decks, then switch to your own notes.</span><button class="btn outline small" id="fresh">Start fresh</button></div><div id="view"></div></div>
+</main>
+</div>
+<dialog id="dialog"><div id="dialog-body"></div></dialog>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<input type="file" id="import-file" accept=".json,application/json" hidden><input type="file" id="note-file" accept=".txt,.md,text/plain,text/markdown" hidden>
+<script src="core.js"></script><script src="app.js"></script>
+</body></html>
